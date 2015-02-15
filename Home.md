@@ -2,11 +2,12 @@ Welcome to the inpowi wiki!
 
 Initial planning phase
 Server:
-* Zend
-* RedBeanPHP
-* Testify.php
+* framework - https://github.com/zendframework/zf2
+* db - https://github.com/gabordemooij/redbean
+* testing https://github.com/marco-fiset/Testify.php
 
 Client:
-* vue.js
-* Medium.js
-* Testify.js
+* gui - https://github.com/yyx990803/vue
+* wysiwyg - https://github.com/jakiestfu/Medium.js
+* scripts - https://github.com/hobodave/bundle-phu
+* testing https://github.com/robertleeplummerjr/testify.js
