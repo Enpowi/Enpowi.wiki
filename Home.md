@@ -1,16 +1,15 @@
-Welcome to the inpowi wiki!
+Welcome to the Enpowi wiki!
 
 Initial planning phase
 Server:
-* framework - https://github.com/zendframework/zf2
+* framework - http://www.slimframework.com/
 * db - https://github.com/gabordemooij/redbean
 * testing - https://github.com/marco-fiset/Testify.php
-* permissions - https://github.com/kaushalkishorejaiswal/UsersACL w/ modification for redbean
+
 
 Client:
 * gui - https://github.com/yyx990803/vue
 * wysiwyg - https://github.com/jakiestfu/Medium.js
-* scripts - https://github.com/hobodave/bundle-phu
 * testing https://github.com/robertleeplummerjr/testify.js
 
 Extensions:
